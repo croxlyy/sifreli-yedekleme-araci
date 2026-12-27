@@ -1,0 +1,15 @@
+{
+  "bozmadan_once": {
+    "a.txt": "SAGLAM",
+    "b.txt": "SAGLAM",
+    "c.txt": "SAGLAM",
+    "d.txt": "SAGLAM"
+  },
+  "bozduktan_sonra": {
+    "a.txt": "BOZUK: şifre çözülemedi (dosya değişmiş veya anahtar yanlış)",
+    "b.txt": "BOZUK: SHA-256 manifestodakiyle uyuşmuyor",
+    "c.txt": "EKSIK: yedek dosyası yok",
+    "d.txt": "SAGLAM"
+  },
+  "test_gecti": true
+}

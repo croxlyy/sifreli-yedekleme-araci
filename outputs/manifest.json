@@ -1,0 +1,20 @@
+[
+  {
+    "dosya": "ayarlar/uygulama.json",
+    "sha256": "cddadd2e3dd363c329f28146ef68e2b75b658bdf3b6f03227059091acc5a06b2",
+    "tarih": "2026-12-26T23:44:55",
+    "boyut": 65
+  },
+  {
+    "dosya": "envanter.csv",
+    "sha256": "019ef23809fd933c242f8c21369dbe8ee94a8b93ad3b079127407a8c9d73dc57",
+    "tarih": "2026-12-26T23:44:55",
+    "boyut": 58
+  },
+  {
+    "dosya": "notlar.txt",
+    "sha256": "c89a9bde38a9300b54ba6b05ec96d70b17e4d148269a209ffc0c5ce8a86c9b53",
+    "tarih": "2026-12-26T23:44:55",
+    "boyut": 101
+  }
+]
